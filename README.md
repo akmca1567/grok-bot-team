@@ -30,6 +30,12 @@ Built on Grok. Related public work: [GitHub profile](https://github.com/akmca156
 
 Each file in `bots/` states the bot's purpose, trigger and schedule, tools and connectors at a general level, guardrails, and a sanitized spec derived from the bot's published description. Specs were edited before publication so they would not include private details. They should be read as documentation of intent and constraints, not as a live prompt dump.
 
+## More of my work
+
+- [v100-quiet-cooling](https://github.com/akmca1567/v100-quiet-cooling): Parametric 3D-printed quiet cooling manifold for passive Tesla V100 PCIe cards.
+- [VibeTipper](https://github.com/akmca1567/vibetipper): A free iOS tip calculator that uses emoji vibes instead of percentages.
+- [GitHub profile](https://github.com/akmca1567)
+
 ## License
 
 [MIT](LICENSE), Copyright 2026 akmca1567.
